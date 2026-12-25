@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "note": "Normalized ROI crop coordinates [x0, y0, x1, y1] in 0..1 page space (top-left origin). Each ROI targets a visual region where aggressive PDF compression commonly breaks readability or image quality.",
+  "samples": [
+    {
+      "id": "01_passport_mrz",
+      "file": "01_passport_mrz.pdf",
+      "title": "Simulated Passport / ID Scan (MRZ + Red Seal)",
+      "description": "Single-page high-resolution scan simulation with subtle paper noise, fine serial text, red circular stamp, signature, and bottom MRZ machine-readable lines.",
+      "rois": [
+        {
+          "id": "mrz_code",
+          "label": "MRZ Machine-Readable Zone",
+          "page": 0,
+          "box": [0.06, 0.78, 0.94, 0.90]
+        },
+        {
+          "id": "seal_and_serial",
+          "label": "Red Stamp & Fine Serial Text",
+          "page": 0,
+          "box": [0.54, 0.36, 0.92, 0.59]
+        }
+      ]
+    },
+    {
+      "id": "02_mixed_academic",
+      "file": "02_mixed_academic.pdf",
+      "title": "Mixed Academic Report (Selectable Text + Table + Photo)",
+      "description": "3-page document mixing native vector body text, thin-line data table, and high-detail color figure.",
+      "rois": [
+        {
+          "id": "table_lines",
+          "label": "Tiny Text & Thin Table Lines",
+          "page": 0,
+          "box": [0.08, 0.39, 0.92, 0.62]
+        },
+        {
+          "id": "photo_figure",
+          "label": "Embedded Color Photo Figure",
+          "page": 1,
+          "box": [0.10, 0.14, 0.90, 0.52]
+        }
+      ]
+    },
+    {
+      "id": "03_flat_ui_scan",
+      "file": "03_flat_ui_scan.pdf",
+      "title": "Flat-Color Screenshot / Invoice Scan (Halo Test)",
+      "description": "2-page rasterized invoice/UI style sheet with crisp dark text on tinted backgrounds and bright red status badges (exposes JPEG ringing/halos and 4:2:0 chroma smear).",
+      "rois": [
+        {
+          "id": "text_on_tint",
+          "label": "Crisp Text on Soft Tint (Halo Check)",
+          "page": 0,
+          "box": [0.07, 0.25, 0.68, 0.45]
+        },
+        {
+          "id": "red_badge",
+          "label": "Red Badge & Micro Numbers",
+          "page": 0,
+          "box": [0.58, 0.10, 0.93, 0.25]
+        }
+      ]
+    },
+    {
+      "id": "04_portfolio_gradients",
+      "file": "04_portfolio_gradients.pdf",
+      "title": "Portfolio Spread (Smooth Gradients + Line Art)",
+      "description": "2-page landscape spread combining smooth sunset/sky gradients (banding test) and crisp thin architectural elevation linework.",
+      "rois": [
+        {
+          "id": "smooth_gradient",
+          "label": "Smooth Color Gradient (Banding Check)",
+          "page": 0,
+          "box": [0.05, 0.12, 0.58, 0.58]
+        },
+        {
+          "id": "line_art",
+          "label": "Fine Architectural Lines & Caption",
+          "page": 1,
+          "box": [0.10, 0.20, 0.90, 0.72]
+        }
+      ]
+    }
+  ]
+}

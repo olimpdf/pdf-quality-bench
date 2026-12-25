@@ -1,0 +1,463 @@
+{
+  "generated_at": "2026-12-25T10:39:18Z",
+  "page_dpi": 150,
+  "roi_dpi": 250,
+  "engines": [
+    "demo_pymupdf_150dpi_q75",
+    "demo_raster_96dpi_q28"
+  ],
+  "samples": [
+    {
+      "id": "01_passport_mrz",
+      "title": "Simulated Passport / ID Scan (MRZ + Red Seal)",
+      "original_bytes": 10913112,
+      "engines": {
+        "demo_pymupdf_150dpi_q75": {
+          "bytes": 536933,
+          "reduction_pct": 95.08,
+          "integrity": {
+            "valid": true,
+            "error": null,
+            "page_count_match": true,
+            "max_rect_drift_pt": 0.0,
+            "text_ratio": null,
+            "ref_chars": 0,
+            "test_chars": 0
+          },
+          "worst_page_ssim": 0.9947,
+          "worst_page_psnr": 46.09,
+          "pages": [
+            {
+              "page": 0,
+              "ssim": 0.9947,
+              "psnr_db": 46.09,
+              "edge_ratio": 0.996
+            }
+          ]
+        },
+        "demo_raster_96dpi_q28": {
+          "bytes": 41674,
+          "reduction_pct": 99.62,
+          "integrity": {
+            "valid": true,
+            "error": null,
+            "page_count_match": true,
+            "max_rect_drift_pt": 0.0,
+            "text_ratio": null,
+            "ref_chars": 0,
+            "test_chars": 0
+          },
+          "worst_page_ssim": 0.922,
+          "worst_page_psnr": 26.16,
+          "pages": [
+            {
+              "page": 0,
+              "ssim": 0.922,
+              "psnr_db": 26.16,
+              "edge_ratio": 0.191
+            }
+          ]
+        }
+      },
+      "rois": [
+        {
+          "id": "mrz_code",
+          "label": "MRZ Machine-Readable Zone",
+          "page": 0,
+          "box": [
+            0.06,
+            0.78,
+            0.94,
+            0.9
+          ],
+          "scores": {
+            "demo_pymupdf_150dpi_q75": {
+              "ssim": 0.9987,
+              "psnr_db": 43.94,
+              "edge_ratio": 1.005
+            },
+            "demo_raster_96dpi_q28": {
+              "ssim": 0.8812,
+              "psnr_db": 21.63,
+              "edge_ratio": 0.963
+            }
+          }
+        },
+        {
+          "id": "seal_and_serial",
+          "label": "Red Stamp & Fine Serial Text",
+          "page": 0,
+          "box": [
+            0.54,
+            0.36,
+            0.92,
+            0.59
+          ],
+          "scores": {
+            "demo_pymupdf_150dpi_q75": {
+              "ssim": 0.982,
+              "psnr_db": 37.93,
+              "edge_ratio": 1.014
+            },
+            "demo_raster_96dpi_q28": {
+              "ssim": 0.8093,
+              "psnr_db": 21.3,
+              "edge_ratio": 0.379
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "02_mixed_academic",
+      "title": "Mixed Academic Report (Selectable Text + Table + Photo)",
+      "original_bytes": 21229228,
+      "engines": {
+        "demo_pymupdf_150dpi_q75": {
+          "bytes": 1095599,
+          "reduction_pct": 94.84,
+          "integrity": {
+            "valid": true,
+            "error": null,
+            "page_count_match": true,
+            "max_rect_drift_pt": 0.0,
+            "text_ratio": 1.0,
+            "ref_chars": 2231,
+            "test_chars": 2231
+          },
+          "worst_page_ssim": 0.9918,
+          "worst_page_psnr": 43.03,
+          "pages": [
+            {
+              "page": 0,
+              "ssim": 1.0,
+              "psnr_db": 99.99,
+              "edge_ratio": 1.0
+            },
+            {
+              "page": 1,
+              "ssim": 0.9918,
+              "psnr_db": 43.03,
+              "edge_ratio": 0.994
+            },
+            {
+              "page": 2,
+              "ssim": 0.9918,
+              "psnr_db": 43.09,
+              "edge_ratio": 0.994
+            }
+          ]
+        },
+        "demo_raster_96dpi_q28": {
+          "bytes": 142383,
+          "reduction_pct": 99.33,
+          "integrity": {
+            "valid": true,
+            "error": null,
+            "page_count_match": true,
+            "max_rect_drift_pt": 0.0,
+            "text_ratio": 0.0,
+            "ref_chars": 2231,
+            "test_chars": 0
+          },
+          "worst_page_ssim": 0.8655,
+          "worst_page_psnr": 22.01,
+          "pages": [
+            {
+              "page": 0,
+              "ssim": 0.9104,
+              "psnr_db": 22.01,
+              "edge_ratio": 0.203
+            },
+            {
+              "page": 1,
+              "ssim": 0.8655,
+              "psnr_db": 24.01,
+              "edge_ratio": 0.205
+            },
+            {
+              "page": 2,
+              "ssim": 0.8659,
+              "psnr_db": 24.01,
+              "edge_ratio": 0.204
+            }
+          ]
+        }
+      },
+      "rois": [
+        {
+          "id": "table_lines",
+          "label": "Tiny Text & Thin Table Lines",
+          "page": 0,
+          "box": [
+            0.08,
+            0.39,
+            0.92,
+            0.62
+          ],
+          "scores": {
+            "demo_pymupdf_150dpi_q75": {
+              "ssim": 1.0,
+              "psnr_db": 99.99,
+              "edge_ratio": 1.0
+            },
+            "demo_raster_96dpi_q28": {
+              "ssim": 0.752,
+              "psnr_db": 20.22,
+              "edge_ratio": 0.584
+            }
+          }
+        },
+        {
+          "id": "photo_figure",
+          "label": "Embedded Color Photo Figure",
+          "page": 1,
+          "box": [
+            0.1,
+            0.14,
+            0.9,
+            0.52
+          ],
+          "scores": {
+            "demo_pymupdf_150dpi_q75": {
+              "ssim": 0.9492,
+              "psnr_db": 36.08,
+              "edge_ratio": 0.928
+            },
+            "demo_raster_96dpi_q28": {
+              "ssim": 0.7595,
+              "psnr_db": 21.57,
+              "edge_ratio": 0.548
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "03_flat_ui_scan",
+      "title": "Flat-Color Screenshot / Invoice Scan (Halo Test)",
+      "original_bytes": 423990,
+      "engines": {
+        "demo_pymupdf_150dpi_q75": {
+          "bytes": 423887,
+          "reduction_pct": 0.02,
+          "integrity": {
+            "valid": true,
+            "error": null,
+            "page_count_match": true,
+            "max_rect_drift_pt": 0.0,
+            "text_ratio": null,
+            "ref_chars": 0,
+            "test_chars": 0
+          },
+          "worst_page_ssim": 1.0,
+          "worst_page_psnr": 99.99,
+          "pages": [
+            {
+              "page": 0,
+              "ssim": 1.0,
+              "psnr_db": 99.99,
+              "edge_ratio": 1.0
+            },
+            {
+              "page": 1,
+              "ssim": 1.0,
+              "psnr_db": 99.99,
+              "edge_ratio": 1.0
+            }
+          ]
+        },
+        "demo_raster_96dpi_q28": {
+          "bytes": 80724,
+          "reduction_pct": 80.96,
+          "integrity": {
+            "valid": true,
+            "error": null,
+            "page_count_match": true,
+            "max_rect_drift_pt": 0.0,
+            "text_ratio": null,
+            "ref_chars": 0,
+            "test_chars": 0
+          },
+          "worst_page_ssim": 0.942,
+          "worst_page_psnr": 27.07,
+          "pages": [
+            {
+              "page": 0,
+              "ssim": 0.942,
+              "psnr_db": 27.08,
+              "edge_ratio": 0.18
+            },
+            {
+              "page": 1,
+              "ssim": 0.942,
+              "psnr_db": 27.07,
+              "edge_ratio": 0.18
+            }
+          ]
+        }
+      },
+      "rois": [
+        {
+          "id": "text_on_tint",
+          "label": "Crisp Text on Soft Tint (Halo Check)",
+          "page": 0,
+          "box": [
+            0.07,
+            0.25,
+            0.68,
+            0.45
+          ],
+          "scores": {
+            "demo_pymupdf_150dpi_q75": {
+              "ssim": 1.0,
+              "psnr_db": 99.99,
+              "edge_ratio": 1.0
+            },
+            "demo_raster_96dpi_q28": {
+              "ssim": 0.8122,
+              "psnr_db": 20.31,
+              "edge_ratio": 0.751
+            }
+          }
+        },
+        {
+          "id": "red_badge",
+          "label": "Red Badge & Micro Numbers",
+          "page": 0,
+          "box": [
+            0.58,
+            0.1,
+            0.93,
+            0.25
+          ],
+          "scores": {
+            "demo_pymupdf_150dpi_q75": {
+              "ssim": 1.0,
+              "psnr_db": 99.99,
+              "edge_ratio": 1.0
+            },
+            "demo_raster_96dpi_q28": {
+              "ssim": 0.8707,
+              "psnr_db": 22.11,
+              "edge_ratio": 0.6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "04_portfolio_gradients",
+      "title": "Portfolio Spread (Smooth Gradients + Line Art)",
+      "original_bytes": 3165111,
+      "engines": {
+        "demo_pymupdf_150dpi_q75": {
+          "bytes": 159407,
+          "reduction_pct": 94.96,
+          "integrity": {
+            "valid": true,
+            "error": null,
+            "page_count_match": true,
+            "max_rect_drift_pt": 0.0,
+            "text_ratio": 1.0,
+            "ref_chars": 131,
+            "test_chars": 131
+          },
+          "worst_page_ssim": 0.997,
+          "worst_page_psnr": 48.99,
+          "pages": [
+            {
+              "page": 0,
+              "ssim": 0.997,
+              "psnr_db": 48.99,
+              "edge_ratio": 0.999
+            },
+            {
+              "page": 1,
+              "ssim": 1.0,
+              "psnr_db": 99.99,
+              "edge_ratio": 1.0
+            }
+          ]
+        },
+        "demo_raster_96dpi_q28": {
+          "bytes": 55451,
+          "reduction_pct": 98.25,
+          "integrity": {
+            "valid": true,
+            "error": null,
+            "page_count_match": true,
+            "max_rect_drift_pt": 0.0,
+            "text_ratio": 0.0,
+            "ref_chars": 131,
+            "test_chars": 0
+          },
+          "worst_page_ssim": 0.9374,
+          "worst_page_psnr": 26.24,
+          "pages": [
+            {
+              "page": 0,
+              "ssim": 0.9722,
+              "psnr_db": 28.27,
+              "edge_ratio": 0.292
+            },
+            {
+              "page": 1,
+              "ssim": 0.9374,
+              "psnr_db": 26.24,
+              "edge_ratio": 0.289
+            }
+          ]
+        }
+      },
+      "rois": [
+        {
+          "id": "smooth_gradient",
+          "label": "Smooth Color Gradient (Banding Check)",
+          "page": 0,
+          "box": [
+            0.05,
+            0.12,
+            0.58,
+            0.58
+          ],
+          "scores": {
+            "demo_pymupdf_150dpi_q75": {
+              "ssim": 0.996,
+              "psnr_db": 48.16,
+              "edge_ratio": 0.268
+            },
+            "demo_raster_96dpi_q28": {
+              "ssim": 0.9914,
+              "psnr_db": 41.39,
+              "edge_ratio": 0.492
+            }
+          }
+        },
+        {
+          "id": "line_art",
+          "label": "Fine Architectural Lines & Caption",
+          "page": 1,
+          "box": [
+            0.1,
+            0.2,
+            0.9,
+            0.72
+          ],
+          "scores": {
+            "demo_pymupdf_150dpi_q75": {
+              "ssim": 1.0,
+              "psnr_db": 99.99,
+              "edge_ratio": 1.0
+            },
+            "demo_raster_96dpi_q28": {
+              "ssim": 0.8175,
+              "psnr_db": 21.55,
+              "edge_ratio": 1.444
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

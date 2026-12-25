@@ -1,0 +1,17 @@
+image: python:3.12-slim
+
+stages:
+  - test
+
+smoke_bench:
+  stage: test
+  script:
+    - pip install --no-cache-dir -r requirements.txt
+    - python samples/generate_samples.py
+    - python bench/run_demo_baselines.py
+    - python bench/compare.py --out-dir results/ci-smoke
+  artifacts:
+    when: always
+    paths:
+      - results/ci-smoke/
+    expire_in: 7 days

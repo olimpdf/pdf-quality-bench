@@ -1,0 +1,5 @@
+# PDF Quality Bench
+
+Visual quality benchmark specifications for high-risk regions in PDF compression.
+Each ROI coordinate is normalized `[x0, y0, x1, y1]` in page space (0.0 to 1.0)
+so crops remain pixel-aligned regardless of internal image downsampling.
